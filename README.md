@@ -47,8 +47,4 @@
 - 📜 AI Agentic Design Patterns with AutoGen (DeepLearning.AI)
 - 🎓 MSc Data Science, CGPA 8.5/10
 
-### 📊 GitHub stats
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sid0702&show_icons=true&locale=en&theme=dracula&hide_border=false" height="150" alt="GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=sid0702&show_icons=true&locale=en&layout=compact&theme=dracula&hide_border=false" height="150" alt="Top languages" />
-</p>
+<p align="center"><i>Always happy to talk about data, dashboards and AI. The best way to reach me is <a href="mailto:siddharthnautiyalofficial@gmail.com">email</a> or <a href="https://www.linkedin.com/in/nautiyalsiddharth">LinkedIn</a>.</i></p>
