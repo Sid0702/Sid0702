@@ -74,7 +74,7 @@ I like work that sits between data and software: getting data in, making sense o
 ### 📊 Analytics & BI
 | Project | What it does | Stack |
 |---|---|---|
-| Real-time travel dashboard *(Mismo, private)* | Live dashboard streamed from Azure Event Hubs through Stream Analytics into Azure SQL | Power BI, Azure |
+| Real-time travel dashboard | Live dashboard streamed from Azure Event Hubs through Stream Analytics into Azure SQL | Power BI, Azure |
 | SDG 7 dashboard *(2nd place)* | Tracks global progress on UN SDG 7 (affordable and clean energy) from official reports | Power BI |
 | [Web analytics with GA4](https://github.com/Sid0702/ShopAnalytics-GA4) | Demo online store instrumented with Google Analytics 4 to track user behaviour | GA4, HTML, JavaScript |
 
